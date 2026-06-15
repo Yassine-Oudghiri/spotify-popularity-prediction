@@ -2,9 +2,6 @@
 
 > Un pipeline de *data science* complet — de la donnée brute à la décision — appliqué à **114 000 titres** du catalogue Spotify.
 
-![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white)
 
 ---
 
