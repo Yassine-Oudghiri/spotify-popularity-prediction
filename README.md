@@ -1,4 +1,4 @@
-# 🎵 Prédiction de la popularité de titres musicaux (Spotify)
+#  Prédiction de la popularité de titres musicaux (Spotify)
 
 > Un pipeline de *data science* complet — de la donnée brute à la décision — appliqué à **114 000 titres** du catalogue Spotify.
 
